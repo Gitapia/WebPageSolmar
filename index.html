@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Paraíso - Tu lugar de descanso ideal</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Encabezado y menú -->
+    <header>
+        <div class="container header-content">
+            <div class="logo-section">
+                <div class="logo-image">
+                    <img src="/img/LOGO.JPG" alt="Logo Hotel SOLMAR">
+                </div>
+                <div class="logo-text">
+                    <h1>Hotel SOLMAR</h1>
+                    <p class="tagline">Lujo y Elegancia en Cabo San Lucas</p>
+                </div>
+            </div>
+            <div class="menu-toggle">☰</div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#La Colección">La Colección</a></li>
+                    <li><a href="#Concierge">Concierge</a></li>
+                    <li><a href="#Reuniones">Reuniones</a></li>
+                    <li><a href="#ofertas">Ofertas</a></li>
+                    <li><a href="#Virtual Tour">Virtual Tour</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Formulario de reserva -->
+    <div class="container">
+        <div class="booking-form-container">
+            <form class="booking-form" id="reservaForm">
+                <div class="form-group">
+                    <label for="llegada">ENTRADA</label>
+                    <input type="date" id="llegada" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="salida">SALIDA</label>
+                    <input type="date" id="salida" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="adultos">ADULTOS</label>
+                    <select id="adultos" class="form-control" required>
+                        <option value="1">1 Adulto</option>
+                        <option value="2" selected>2 Adultos</option>
+                        <option value="3">3 Adultos</option>
+                        <option value="4">4 Adultos</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="ninos">NIÑOS</label>
+                    <select id="ninos" class="form-control">
+                        <option value="0" selected>0 Niños</option>
+                        <option value="1">1 Niño</option>
+                        <option value="2">2 Niños</option>
+                        <option value="3">3 Niños</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="habitaciones">HABITACIONES</label>
+                    <select id="habitaciones" class="form-control" required>
+                        <option value="1" selected>1 Habitación</option>
+                        <option value="2">2 Habitaciones</option>
+                        <option value="3">3 Habitaciones</option>
+                        <option value="4">4 Habitaciones</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="codigo">CÓDIGO PROMOCIONAL</label>
+                    <input type="text" id="codigo" class="form-control" placeholder="Opcional">
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="btn-reservar">RESERVAR</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Carrusel de imágenes -->
+    <section id="inicio" class="carousel">
+        <div class="carousel-slides">
+            <div class="carousel-slide">
+                <img src="/img/gale2.JPG" alt="Vista del hotel">
+                <div class="slide-caption">
+                    <h2>Bienvenido a SOLMAR</h2>
+                    <p>Disfruta de una experiencia única en un entorno paradisíaco</p>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <img src="/img/gale3.JPG" alt="Habitación de lujo">
+                <div class="slide-caption">
+                    <h2>Habitaciones de Lujo</h2>
+                    <p>Confort y elegancia en cada detalle</p>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <img src="/img/gale7.JPG" alt="Piscina del hotel">
+                <div class="slide-caption">
+                    <h2>Área de Piscina</h2>
+                    <p>Relájate en nuestras exclusivas instalaciones</p>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-arrow prev">&#10094;</div>
+        <div class="carousel-arrow next">&#10095;</div>
+        <div class="carousel-controls">
+            <div class="carousel-control active"></div>
+            <div class="carousel-control"></div>
+            <div class="carousel-control"></div>
+        </div>
+    </section>
+
+    <!-- Sección de bienvenida -->
+    <section class="welcome-section">
+        <div class="container">
+            <div class="welcome-content">
+                <h1>Hotel Paraíso & Resorts</h1>
+                <h2>Bienvenidos al sitio web oficial</h2>
+                <div class="welcome-text">
+                    <p>Te damos la bienvenida a Hotel Paraíso & Resorts, una colección de propiedades en las costas más exclusivas, cada una ofreciendo una experiencia única diseñada específicamente para que tengas unas vacaciones de ensueño.</p>
+                    <p>Desde el esplendor de Grand Paraíso Land's End hasta la privacidad de Grand Paraíso Pacific Dunes y el lujo inigualable de Grand Paraíso The Residences, encontrarás el destino ideal para ti en nuestra diversa colección de resorts.</p>
+                    <p>Nuestro compromiso es brindarte experiencias memorables con servicios de primera clase, gastronomía excepcional y alojamientos que superan todas tus expectativas.</p>
+                </div>
+                <div class="welcome-features">
+                    <div class="feature">
+                        <div class="feature-image">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Servicio 5 Estrellas">
+                        </div>
+                        <h3>Servicio 5 Estrellas</h3>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-image">
+                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Playas Privadas">
+                        </div>
+                        <h3>Playas Privadas</h3>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-image">
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Gastronomía Gourmet">
+                        </div>
+                        <h3>Gastronomía Gourmet</h3>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-image">
+                            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Lujo Inigualable">
+                        </div>
+                        <h3>Lujo Inigualable</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Sección de beneficios -->
+   <section class="benefits-section">
+        <div class="container">
+            <div class="benefits-header">
+                <h2>Beneficios por reservar en nuestro sitio oficial</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-image">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Restaurante gourmet">
+                    </div>
+                    <div class="benefit-content">
+                        <h3>Restaurantes</h3>
+                        <p>Acceso exclusivo a nuestros restaurantes gourmet con menú degustación incluido</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-image">
+                        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Spa y bienestar">
+                    </div>
+                    <div class="benefit-content">
+                        <h3>Spa</h3>
+                        <p>Sesiones de spa gratuitas y tratamientos de bienestar para tu relajación</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-image">
+                        <img src="https://images.unsplash.com/photo-1582582621959-48d27397dc69?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Suite de lujo">
+                    </div>
+                    <div class="benefit-content">
+                        <h3>Suites</h3>
+                        <p>Upgrade gratuito a suites de lujo según disponibilidad al reservar directamente</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Vistas al mar">
+                    </div>
+                    <div class="benefit-content">
+                        <h3>Vistas</h3>
+                        <p>Habitaciones con las mejores vistas al mar y atardeceres espectaculares</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Sección de galería -->
+    <section id="galeria">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestras Instalaciones</h2>
+                <p>Descubre los espacios que harán de tu estancia una experiencia inolvidable</p>
+            </div>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="/img/spa.JPG" alt="Spa del hotel">
+                    <div class="gallery-caption">
+                        <h3>Spa & Bienestar</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Restaurante del hotel">
+                    <div class="gallery-caption">
+                        <h3>Restaurante Gourmet</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="/img/gale8.JPG" alt="Salones para Eventos">
+                    <div class="gallery-caption">
+                        <h3>Salones para Eventos</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="/img/gale4.JPG">
+                    <div class="gallery-caption">
+                        <h3>Piscina</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="/img/boda.JPG">
+                    <div class="gallery-caption">
+                        <h3>Bodas</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="/img/fit.JPG">
+                    <div class="gallery-caption">
+                        <h3>Centro de Fitness</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de ofertas especiales -->
+    <section id="ofertas" class="offers-section">
+        <div class="container">
+            <div class="offers-header">
+                <h1>Ofertas especiales</h1>
+                <h2>Hotel Paraíso & Resorts</h2>
+                <p class="offers-description">
+                    Descubre las mejores experiencias vacacionales con nuestros exclusivos paquetes y promociones. 
+                    Desde escapadas románticas hasta aventuras familiares y expediciones emocionantes, 
+                    tenemos la oferta perfecta para ti.
+                </p>
+                <div class="divider"></div>
+                <a href="#todas-ofertas" class="btn-ver-todas">Ver todas las ofertas</a>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="/img/spa.JPG">
+                        <div class="offer-badge"> SPA ESCAPADA</div>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Estancia + Experiencia de Spa</h3>
+                        <p>Disfruta de 3 noches de alojamiento en suite de lujo + masajes relajantes para dos personas + acceso ilimitado al spa.</p>
+                        <div class="offer-price">
+                            <span class="price">$1,299</span>
+                            <span class="price-note">por 3 noches</span>
+                        </div>
+                        <div class="offer-actions">
+                            <button class="btn-reserva">Reserva ahora</button>
+                            <a href="#spa-detalles" class="btn-ver-mas">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="/img/Pesca.JPG">
+                        <div class="offer-badge">🎣 TEMPORADA ESPECIAL</div>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Temporada de Pesca en Los Cabos</h3>
+                        <p>Paquete completo de 4 días: alojamiento + equipo de pesca + guía experto + preparación de tu captura del día.</p>
+                        <div class="offer-price">
+                            <span class="price">$1,899</span>
+                            <span class="price-note">por 4 noches</span>
+                        </div>
+                        <div class="offer-actions">
+                            <button class="btn-reserva">Reserva ahora</button>
+                            <a href="#pesca-detalles" class="btn-ver-mas">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="/img/golf.JPG">
+                        <div class="offer-badge">⛳ STAY & PLAY</div>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Golf Paradise Experience</h3>
+                        <p>Incluye 2 noches en suite ejecutiva + green fees para 18 hoyos + traslados al campo de golf + desayuno gourmet.</p>
+                        <div class="offer-price">
+                            <span class="price">$899</span>
+                            <span class="price-note">por 2 noches</span>
+                        </div>
+                        <div class="offer-actions">
+                            <button class="btn-reserva">Reserva ahora</button>
+                            <a href="#golf-detalles" class="btn-ver-mas">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+    <!-- Sección de Bodas (nueva) -->
+        <section class="bodas">
+            <div class="bodas-contenido">
+                <div class="bodas-texto">
+                    <h1 class="bodas-titulo">Boda</h1>
+                    <div class="bodas-menu">
+                        <span class="menu-item">Golf</span>
+                        <span class="menu-item">Blog</span>
+                    </div>
+                    <div class="separador"></div>
+                    <h2 class="bodas-subtitulo">Una boda en sueño</h2>
+                    <p class="bodas-descripcion">
+                        Celebra tu amor en la costa de Cabo con nuestros paquetes de boda personalizados. 
+                        Desde lugares impresionantes hasta servicios a medida, nos aseguramos de que tu día 
+                        especial sea tan único como tu historia de amor.
+                    </p>
+                    
+                </div>
+                <div class="bodas-imagen">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Boda en la playa">
+                </div>
+            </div>
+        </section>
+    </div>
+    
+
+<!-- Sección de programa de fidelización -->
+    <section class="fidelizacion">
+            <div class="fidelizacion-contenido">
+                <h2 class="fidelizacion-titulo">Únete a nuestro programa de fidelización</h2>
+                <p class="fidelizacion-descripcion">
+                    Inscríbete en Solmar Rewards para disfrutar de beneficios exclusivos en tus vacaciones soñadas. 
+                    Disfruta de un 10% de descuento en cada reserva, un 15% en los masajes del spa y ofertas 
+                    personalizadas que mejorarán tu estancia.
+                </p>
+                <button class="fidelizacion-boton" id="accederBtn">Acceder</button>
+            </div>
+        </section>
+    </div>
+
+    
+
+    <!-- Formulario de contacto compacto -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <div class="contact-compact">
+                <div class="contact-info">
+                    <h2>Contáctanos</h2>
+                    <p>Estamos aquí para ayudarte. Escríbenos y te responderemos a la brevedad.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>Avenida Solmar #1 Col. Centro Cabo San Lucas, BCS C.P. 23450 México</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <p>+1 877 2446926</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>reservations@solmar.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form-compact">
+                    <div class="form-row">
+                        <div class="form-group-compact">
+                            <input type="text" id="nombre-compact" class="form-control-compact" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group-compact">
+                            <input type="email" id="email-compact" class="form-control-compact" placeholder="Correo electrónico" required>
+                        </div>
+                    </div>
+                    <div class="form-group-compact">
+                        <input type="text" id="asunto-compact" class="form-control-compact" placeholder="Asunto" required>
+                    </div>
+                    <div class="form-group-compact">
+                        <textarea id="mensaje-compact" class="form-control-compact" placeholder="Tu mensaje..." rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-compact">Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <body>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Hotel SOLMAR</h3>
+                    <p>Un refugio de lujo y tranquilidad donde cada detalle está pensado para tu comodidad.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 6.62 5.367 11.987 11.988 11.987c6.62 0 11.987-5.367 11.987-11.987C24.014 5.367 18.637.001 12.017.001zM8.449 16.988c-1.297 0-2.448-.7-3.062-1.75-.614-1.05-.614-2.35 0-3.4.614-1.05 1.765-1.75 3.062-1.75s2.448.7 3.062 1.75c.614 1.05.614 2.35 0 3.4-.614 1.05-1.765 1.75-3.062 1.75z"/>
+                                <circle cx="18.394" cy="5.595" r="1.439"/>
+                                <path d="M15.222 16.988c-1.297 0-2.448-.7-3.062-1.75-.614-1.05-.614-2.35 0-3.4.614-1.05 1.765-1.75 3.062-1.75s2.448.7 3.062 1.75c.614 1.05.614 2.35 0 3.4-.614 1.05-1.765 1.75-3.062 1.75z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="X (Twitter)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="TikTok">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 0 1-5.201 1.743l-.002-.001.002.001a2.895 2.895 0 0 1 3.183-4.51v-3.5a6.329 6.329 0 0 0-5.394 10.692 6.33 6.33 0 0 0 10.857-4.424V8.687a8.182 8.182 0 0 0 4.773 1.526V6.79a4.831 4.831 0 0 1-1.003-.104z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#mapa-del-sitio">Mapa del sitio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#politica-de-privacidad">Política de privacidad</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            Avenida Solmar #1 Col. Centro Cabo San Lucas, BCS C.P. 23450 México
+                        </li>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            +1 877 2446926
+                        </li>
+                        <li>
+                            <span class="contact-icon">✉️</span>
+                            reservations@solmar.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Hotel SOLMAR. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="carousel-fixed.js"></script>
+    <script src="fidelizacion.js"></script>
+</body>
+</html>
